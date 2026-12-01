@@ -1,10 +1,19 @@
 # Hi there! I'm Guilherme 👋
 
-### Full-Stack & .NET Developer | B.S. in Computer Science (ISEC)
+### Full-Stack & .NET Developer | M.S. in Computer Engineering @ UFP
 
-Software Engineering Intern and Computer Science graduate focused on building scalable backend services, real-time web applications, and cross-platform mobile apps.
+Software Engineering Intern and Computer Science graduate (ISEC), currently pursuing a **Master's in Computer Engineering (Mestrado em Engenharia Informática)** at **Universidade Fernando Pessoa (UFP)**.
 
-Over the past year, my focus has expanded from **C# / .NET** backend architecture into end-to-end product engineering with **React + TypeScript**, **React Native (Expo)**, **PostgreSQL**, and **Firebase**.
+I build scalable backend services, real-time web platforms, and cross-platform mobile apps—combining **C# / .NET**, **React + TypeScript**, and **React Native** with ongoing graduate work in **Go**, **Semantic Web**, **Machine Learning**, and **Wireless Networks**.
+
+---
+
+## 🎓 Master's Focus (UFP)
+
+- **Distributed Systems in Go:** Building concurrent, fault-tolerant distributed services and exploring communication patterns in Go.
+- **Semantic Web & Web 3.0:** Working with ontologies, knowledge representation, and semantic data modeling.
+- **Applied Machine Learning:** Developing practical ML workflows, model training, and data-driven solutions.
+- **Wireless Networks & Systems:** Studying wireless communication protocols, network architectures, and connectivity fundamentals.
 
 ---
 
@@ -21,28 +30,16 @@ Multi-user mobile app for personal and household budget management synchronized 
 - **Tech Stack:** React Native (Expo SDK 57), Firebase Auth, Cloud Firestore (`onSnapshot`), React Navigation, `react-native-svg`
 - **Highlights:** Shared family groups via invite codes, recurring & variable expense tracking, category budget limits, savings goals, local notifications, Light/Dark themes, and annual **PDF/CSV** report exports.
 
-### 🪙 [MyCOLL](https://github.com/GuiFcosta/MyCOLL) — Cross-Platform Collectibles Marketplace
-Full-stack marketplace for buying and selling collectibles with ~90% shared UI code between Web and Mobile.
-- **Tech Stack:** .NET 8 ASP.NET Core Web API, Blazor WebAssembly, .NET MAUI, Razor Class Library (RCL), SQL Server, EF Core, JWT & RBAC
-- **Highlights:** Separate Client and Supplier workflows, real-time stock control with order rollback, and unified cross-platform experience.
-
 ---
 
 ## 🛠️ Tech Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend & APIs** | C#, .NET (8 / 10), ASP.NET Core Web API, Entity Framework Core, JWT / RBAC, OpenAPI / Scalar, Java |
-| **Frontend & Mobile** | React 19, TypeScript, Tailwind CSS, Vite, React Native (Expo), Blazor WebAssembly, .NET MAUI |
-| **Databases & Cloud** | PostgreSQL, SQL Server, Cloud Firestore, Firebase Auth, Docker |
-| **Foundations** | Distributed Systems, Data Structures, RESTful Architecture, Clean Architecture / MVVM |
-
----
-
-## 📚 Other Notable Work
-- **[Escolinha-Futevolei-Rio](https://github.com/GuiFcosta/Escolinha-Futevolei-Rio)** — C# backend service
-- **[Quiz](https://github.com/GuiFcosta/Quiz)** — Distributed Java classroom quiz system with automatic server failover and real-time DB sync
-- **[ChessGame](https://github.com/GuiFcosta/ChessGame)** — Complete Java & JavaFX chess game structured with MVVM
+| **Backend & Systems** | C#, .NET (8 / 10), Go, Java, ASP.NET Core Web API, Entity Framework Core, JWT / RBAC, OpenAPI / Scalar |
+| **Frontend & Mobile** | React 19, TypeScript, Tailwind CSS, Vite, React Native (Expo) |
+| **Data, Cloud & Semantics** | PostgreSQL, SQL Server, Cloud Firestore, Firebase Auth, Docker, Podman, Ontologies / Semantic Web |
+| **Core Focus** | Distributed Systems, Applied Machine Learning, Wireless Networks, RESTful Architecture |
 
 ---
 
