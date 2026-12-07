@@ -4,7 +4,7 @@
 
 Software Engineering Intern and Computer Science graduate (ISEC), currently pursuing a **Master's in Computer Engineering (Mestrado em Engenharia Informática)** at **Universidade Fernando Pessoa (UFP)**.
 
-I build scalable backend services, real-time web platforms, and cross-platform mobile apps—combining **C# / .NET**, **React + TypeScript**, and **React Native** with ongoing graduate work in **Go**, **Semantic Web**, **Machine Learning**, and **Wireless Networks**.
+I build scalable backend services, real-time web platforms, and cross-platform mobile apps, combining **C# / .NET**, **React + TypeScript**, and **React Native** with ongoing graduate work in **Go**, **Semantic Web**, **Machine Learning**, and **Wireless Networks**.
 
 ---
 
