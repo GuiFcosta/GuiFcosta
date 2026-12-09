@@ -1,31 +1,31 @@
-# Hi there! I'm Guilherme 👋
+# Guilherme Farias Costa
 
-### Full-Stack & .NET Developer | M.S. in Computer Engineering @ UFP
+**Full-Stack & .NET Developer · M.S. in Computer Engineering @ UFP**
 
-Software Engineering Intern and Computer Science graduate (ISEC), currently pursuing a **Master's in Computer Engineering (Mestrado em Engenharia Informática)** at **Universidade Fernando Pessoa (UFP)**.
-
-I build scalable backend services, real-time web platforms, and cross-platform mobile apps, combining **C# / .NET**, **React + TypeScript**, and **React Native** with ongoing graduate work in **Go**, **Semantic Web**, **Machine Learning**, and **Wireless Networks**.
+Software Engineering Intern and Computer Science graduate (ISEC), currently pursuing a Master's in Computer Engineering at Universidade Fernando Pessoa (UFP). I build backend services, real-time web platforms, and cross-platform mobile apps with **C# / .NET**, **React + TypeScript**, and **React Native**, alongside graduate work in **Go**, **Distributed Systems**, and **Machine Learning**.
 
 ---
 
-## 🎓 Master's Focus (UFP)
+### Highlights
 
-- **Distributed Systems in Go:** Building concurrent, fault-tolerant distributed services and exploring communication patterns in Go.
-- **Semantic Web & Web 3.0:** Working with ontologies, knowledge representation, and semantic data modeling.
-- **Applied Machine Learning:** Developing practical ML workflows, model training, and data-driven solutions.
-- **Wireless Networks & Systems:** Studying wireless communication protocols, network architectures, and connectivity fundamentals.
+- **Full-stack & cross-platform systems.** Experience shipping end-to-end architectures spanning ASP.NET Core / .NET Web APIs, PostgreSQL and SQL Server, React + TypeScript frontends, and React Native / .NET MAUI mobile apps.
+- **Distributed & systems engineering.** Built fault-tolerant client-server clusters in Java with automatic leader failover and database synchronization ([Quiz](https://github.com/GuiFcosta/Quiz)), as well as multithreaded UNIX IPC simulations in C ([TaxiServiceOs](https://github.com/GuiFcosta/TaxiServiceOs)).
 
 ---
 
-## 🚀 Featured Projects (2026)
+### Projects
 
-### 💈 [Clipper](https://github.com/GuiFcosta/clipper) — Barbershop Hub & Real-Time Scheduling
-Full-stack barbershop discovery and real-time appointment scheduling ecosystem (`clipper-api` + `clipper-web` + `clipper-tests`).
-- **Backend:** .NET 10 Web API (C#), PostgreSQL, Entity Framework Core (Npgsql), JWT + Refresh Tokens, Scalar/OpenAPI
-- **Frontend:** React 19, TypeScript, Vite 8, Tailwind CSS v4, React Router v7
-- **Highlights:** Live discovery map (`/radar`), collision-free temporal scheduling, guest/authenticated checkout with QR Digital Pass, and a B2B studio management dashboard (`/b2b`).
+| Project | What it does | Stack & Architecture |
+|---|---|---|
+| [**MyCOLL**](https://github.com/GuiFcosta/MyCOLL) | Cross-platform collectibles marketplace for clients and suppliers, with cart, order tracking, stock rollback, and sales dashboard. | .NET 8, ASP.NET Core Web API, Blazor WebAssembly, .NET MAUI (shared Razor Class Library), SQL Server |
+| [**Quiz**](https://github.com/GuiFcosta/Quiz) | Distributed real-time classroom quiz platform with teacher and student roles and automatic server redundancy. | Java, TCP/UDP & Multicast heartbeats, Directory Service, automatic leader failover, SQLite sync |
+| [**ChessGame**](https://github.com/GuiFcosta/ChessGame) | Complete chess engine and desktop UI with full rule validation, special moves, undo/redo, state serialization, and audio narrator. | Java, JavaFX, MVVM architecture, OOP Design Patterns |
+| [**TaxiServiceOs**](https://github.com/GuiFcosta/TaxiServiceOs) | Autonomous taxi fleet management simulation where a central controller schedules trips and monitors vehicles in real time. | C, UNIX Inter-Process Communication (IPC), Multithreading |
 
-### 💰 [Stash](https://github.com/GuiFcosta/stash) — Family Financial Command Center
-Multi-user mobile app for personal and household budget management synchronized in real time in the cloud.
-- **Tech Stack:** React Native (Expo SDK 57), Firebase Auth, Cloud Firestore (`onSnapshot`), React Navigation, `react-native-svg`
-- **Highlights:** Shared family groups via invite codes, recurring & variable expense tracking, category budget limits, savings goals, local notifications, Light/Dark themes, and annual **PDF/CSV** report exports.
+---
+
+### Currently
+
+- [**Clipper**](https://github.com/GuiFcosta/clipper) — Full-stack barbershop discovery and real-time appointment scheduling ecosystem (`clipper-api` + `clipper-web` + `clipper-tests`), featuring a live discovery map, collision-free scheduling, QR Digital Pass checkout, and a B2B studio dashboard (.NET 10, PostgreSQL, React 19, TypeScript).
+- [**Stash**](https://github.com/GuiFcosta/stash) — Multi-user family financial command center synchronized in real time in the cloud, with shared household groups, category budgets, savings goals, and PDF/CSV annual reports (React Native / Expo, Firebase Auth, Cloud Firestore).
+- **Tinto** *(private)* — Currently in active development.
